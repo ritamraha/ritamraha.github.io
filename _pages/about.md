@@ -8,7 +8,7 @@ no_sidebar: true
 {% for member in site.data.pi %}
 <div class="jumbotron">
 <div class="row">
-<div class="col-sm-4">
+<div class="col-sm-4 col-lg-3">
   <img
   class="about-photo"
   src="{{ site.url }}{{ site.baseurl }}/images/selfpic/{{ member.photo }}"
@@ -18,7 +18,7 @@ no_sidebar: true
   alt="{{ member.name }} portrait"
 />
 </div>
-<div class="col-sm-8 col-xs-12">
+<div class="col-sm-8 col-lg-9 col-xs-12">
   <h3>{{ member.name }}</h3>
   <h4><i>{{ member.info }}</i></h4>
   {% if member.email %}<a href="mailto:{{ member.email }}" aria-label="Email" target="_blank"><i class="fa fa-envelope-square fa-3x" aria-hidden="true"></i></a> {% endif %}
