@@ -2414,3 +2414,6 @@ html {
 @media (min-width: 992px) and (max-width: 1359px) {
   .navbar > .container-fluid { padding-right: 64px; }
 }
+
+/* Your own name in publication author lists */
+.paper-authors .me { font-weight: 700; color: var(--text-primary); }

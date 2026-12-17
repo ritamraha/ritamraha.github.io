@@ -85,7 +85,8 @@
             {%- assign author_name = a -%}
           {%- endif -%}
 
-          {{ author_name }}
+          {%- assign author_name = author_name | strip -%}
+          {%- if author_name == site.author -%}<strong class="me">{{ author_name }}</strong>{%- else -%}{{ author_name }}{%- endif -%}
 
           {%- if total == 2 and forloop.last == false -%}
             &nbsp;and&nbsp;
