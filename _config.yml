@@ -1,31 +1,36 @@
 # Site settings
 title: Ritam Raha
-email: ritam.raha18@gmail.com
-description: Ritam Raha's Homepage
+description: >-
+  Ritam Raha, postdoctoral researcher at the Max Planck Institute for
+  Software Systems, working on formal methods, verification and learning
+  for cyber-physical systems.
 baseurl: ""
-url: ""
+url: "https://ritamraha.github.io"
+author: Ritam Raha
+lang: en
+
+# Used by jekyll-seo-tag for link previews and search results
+logo: /images/selfpic/self_cropped.jpg
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/selfpic/self_cropped.jpg
+twitter:
+  card: summary
+social:
+  name: Ritam Raha
+  links:
+    - https://github.com/ritamraha
+    - https://scholar.google.com/citations?user=9zJyPuQAAAAJ
+    - https://dblp.org/pid/249/2185.html
+    - https://www.linkedin.com/in/ritam-raha-157491118/
 
 
 # Google analytics ID: Remove or use your own!
 # google_analytics: UA-167467135-1
 # google_analytics_4: G-02KDGRRB2T
 # google_tag_manager: GTM-TZ9Z7HZ
-
-# Footer info
-affiliation: >
-    Ritam Raha<br/>
-    Postdoctoral Researcher in Computer Science<br/>
-    <a href="https://www.mpi-sws.org/" target="_blank">Max Planck Institute for Software Systems</a><br/>
-   
-location: >
-  Max Planck Institute for Software Systems<br/>
-  Room 318<br/>
-  Paul-Ehrlich Strasse G 26<br/>
-  67663 Kaiserslautern, Germany
-
-contact: >
-    <a href="mailto:ritam.raha18@gmail.com" target="_blank"><i class="fa fa-envelope fa-1x"></i> Contact Ritam via email</a> <br/>
-    <a href="/aboutwebsite.html"><i class="fa fa-github fa-1x"></i> Use this site as a template!</a>
 
 # Pages shown in navbar
 nav_pages:
@@ -91,11 +96,23 @@ scholar:
 sass:
   sass_dir: _sass
   style: compressed
+  load_paths:
+    - _sass
+    - bootstrap-4-jekyll
+  # Bootstrap 4's SCSS predates Dart Sass; hide its deprecation noise
+  quiet_deps: true
+  silence_deprecations: [import, global-builtin, color-functions, slash-div]
 
 exclude:
   - Gemfile
   - Gemfile.lock
-  - update_boostrap.sh
+  - update_bootstrap.sh
   - switch_theme.sh
   - tags
   - Rakefile
+  - README.md
+  - vendor
+  # CV sources: only cv/cv.pdf should be public (cv.tex contains personal details)
+  - cv/cv.tex
+  - cv/biblatex.cfg
+  - cv/self.jpg

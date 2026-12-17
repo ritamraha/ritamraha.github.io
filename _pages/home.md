@@ -1,7 +1,7 @@
 ---
 title: "Home"
 layout: homelay
-sitemap: false
+description: "Homepage of Ritam Raha, postdoctoral researcher at MPI-SWS working on formal methods, verification and learning for cyber-physical systems."
 permalink: /
 ---
 

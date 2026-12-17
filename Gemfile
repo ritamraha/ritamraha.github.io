@@ -1,10 +1,13 @@
 source 'https://rubygems.org'
 
-gem "jekyll", "4.1.1"
-gem 'thin', '~> 1.8.2'
-gem "rack", ">= 2.2.3"
-gem "sassc", ">2.0.1"
+gem "jekyll", "~> 4.4"
+gem "jekyll-scholar", "~> 7.3"
 gem "kramdown-parser-gfm"
-gem 'jekyll-scholar'
 
-gem "webrick", "~> 1.7"
+group :jekyll_plugins do
+  gem "jekyll-seo-tag"
+  gem "jekyll-sitemap"
+end
+
+# Needed on Ruby 3+ for `jekyll serve`
+gem "webrick", "~> 1.8"
