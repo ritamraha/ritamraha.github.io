@@ -1,7 +1,7 @@
 ---
 title: "Service"
 layout: gridlay
-sitemap: false
+description: "Teaching, supervision, program committee and reviewing service of Ritam Raha."
 permalink: /service/
 ---
 

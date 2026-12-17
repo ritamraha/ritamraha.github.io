@@ -1,7 +1,7 @@
 ---
 title: "About"
 layout: gridlay
-sitemap: false
+description: "About Ritam Raha: education, positions and contact links."
 permalink: /about/
 no_sidebar: true
 ---
@@ -21,46 +21,46 @@ no_sidebar: true
 <div class="col-sm-8 col-xs-12">
   <h3>{{ member.name }}</h3>
   <h4><i>{{ member.info }}</i></h4>
-  {% if member.email %}<a href="mailto:{{ member.email }}" target="_blank"><i class="fa fa-envelope-square fa-3x"></i></a> {% endif %}
-  {% if member.cv %} <a href="{{ site.url }}{{ site.baseurl }}/{{ member.cv }}" target="_blank"><i class="ai ai-cv-square ai-3x"></i></a> {% endif %}
-  {% if member.scholar %} <a href="{{ member.scholar }}" target="_blank"><i class="ai ai-google-scholar-square ai-3x"></i></a> {% endif %}
-  {% if member.dblp %}    <a href="{{ member.dblp }}"    target="_blank" rel="noopener noreferrer"><i class="ai ai-dblp-square ai-3x"></i></a> {% endif %}
-  {% if member.github %} <a href="{{ member.github }}" target="_blank"><i class="fa fa-github-square fa-3x"></i></a> {% endif %}
-  {% if member.linkedin %} <a href="{{ member.linkedin }}" target="_blank"><i class="fa fa-linkedin-square fa-3x"></i></a> {% endif %}
+  {% if member.email %}<a href="mailto:{{ member.email }}" aria-label="Email" target="_blank"><i class="fa fa-envelope-square fa-3x" aria-hidden="true"></i></a> {% endif %}
+  {% if member.cv %} <a href="{{ site.url }}{{ site.baseurl }}/{{ member.cv }}" aria-label="CV (PDF)" target="_blank"><i class="ai ai-cv-square ai-3x" aria-hidden="true"></i></a> {% endif %}
+  {% if member.scholar %} <a href="{{ member.scholar }}" aria-label="Google Scholar" target="_blank"><i class="ai ai-google-scholar-square ai-3x" aria-hidden="true"></i></a> {% endif %}
+  {% if member.dblp %}    <a href="{{ member.dblp }}" aria-label="DBLP"    target="_blank" rel="noopener noreferrer"><i class="ai ai-dblp-square ai-3x" aria-hidden="true"></i></a> {% endif %}
+  {% if member.github %} <a href="{{ member.github }}" aria-label="GitHub" target="_blank"><i class="fa fa-github-square fa-3x" aria-hidden="true"></i></a> {% endif %}
+  {% if member.linkedin %} <a href="{{ member.linkedin }}" aria-label="LinkedIn" target="_blank"><i class="fa fa-linkedin-square fa-3x" aria-hidden="true"></i></a> {% endif %}
 
   <ul style="overflow: hidden">
   {% if member.number_educ == 1 %}
-  <li> {{ member.education1 | replace: "-","&#8211;"}} </li>
+  <li> {{ member.education1 }} </li>
   {% endif %}
   {% if member.number_educ == 2 %}
-  <li> {{ member.education1 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education2 | replace: "-","&#8211;"}} </li>
+  <li> {{ member.education1 }} </li>
+  <li> {{ member.education2 }} </li>
   {% endif %}
   {% if member.number_educ == 3 %}
-  <li> {{ member.education1 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education2 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education3 | replace: "-","&#8211;"}} </li>
+  <li> {{ member.education1 }} </li>
+  <li> {{ member.education2 }} </li>
+  <li> {{ member.education3 }} </li>
   {% endif %}
   {% if member.number_educ == 4 %}
-  <li> {{ member.education1 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education2 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education3 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education4 | replace: "-","&#8211;"}} </li>
+  <li> {{ member.education1 }} </li>
+  <li> {{ member.education2 }} </li>
+  <li> {{ member.education3 }} </li>
+  <li> {{ member.education4 }} </li>
   {% endif %}
   {% if member.number_educ == 5 %}
-  <li> {{ member.education1 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education2 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education3 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education4 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education5 | replace: "-","&#8211;"}} </li>
+  <li> {{ member.education1 }} </li>
+  <li> {{ member.education2 }} </li>
+  <li> {{ member.education3 }} </li>
+  <li> {{ member.education4 }} </li>
+  <li> {{ member.education5 }} </li>
   {% endif %}
   {% if member.number_educ == 6 %}
-  <li> {{ member.education1 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education2 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education3 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education4 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education5 | replace: "-","&#8211;"}} </li>
-  <li> {{ member.education6 | replace: "-","&#8211;"}} </li>
+  <li> {{ member.education1 }} </li>
+  <li> {{ member.education2 }} </li>
+  <li> {{ member.education3 }} </li>
+  <li> {{ member.education4 }} </li>
+  <li> {{ member.education5 }} </li>
+  <li> {{ member.education6 }} </li>
   {% endif %}
   </ul>
 </div>

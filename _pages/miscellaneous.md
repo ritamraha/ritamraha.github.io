@@ -1,7 +1,7 @@
 ---
 title: "Miscellaneous"
 layout: gridlay
-sitemap: false
+description: "Miscellaneous notes and links from Ritam Raha."
 permalink: /miscellaneous/
 ---
 
