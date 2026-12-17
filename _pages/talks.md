@@ -1,7 +1,7 @@
 ---
 title: "Talks"
 layout: gridlay
-sitemap: false
+description: "Talks and slides by Ritam Raha."
 permalink: /talks/
 ---
 
