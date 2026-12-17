@@ -30,14 +30,14 @@ permalink: /service/
 	line-height: 1.45;
 }
 .jumbotron li { margin-bottom: 8px; }
+/* second line under an item (course details, project title) */
+.svc-sub { display: block; font-size: 0.92em; opacity: 0.75; margin-top: 2px; }
 </style>
 
 <div class="jumbotron">
 ### Teaching
 
-* Advanced Automata Theory 2024 (instructor)
-
-  \- RPTU Kaiserslautern core master course (8 ECTS) (joint with Anne-Kathrin Schmuck)
+* Advanced Automata Theory 2024 (instructor) <span class="svc-sub">RPTU Kaiserslautern core master course (8 ECTS) (joint with Anne-Kathrin Schmuck)</span>
 
 ### Teaching Assistant
 
@@ -49,22 +49,10 @@ permalink: /service/
 <div class="jumbotron">
 ### Thesis/Internship Supervision
 
-* Sarah Langenstein, RPTU Kaiserslautern, Germany 
-
-  \- Project: Different Settings for Timed Games
-
-* Lars Van Roy, University of Antwerp, Belgium 
-
-    \- Project: C Code Conversion to One Counter Automata for Reachability Analysis
-
-* Igor Schittekat, University of Antwerp, Belgium
-
-    \- Project: Polyregular relations
-
-
-* Pieter Hendriks, University of Antwerp, Belgium
-
-    \- Project: Learning an Efficient Online STL Robustness Monitor
+* Sarah Langenstein, RPTU Kaiserslautern, Germany <span class="svc-sub">Project: Different Settings for Timed Games</span>
+* Lars Van Roy, University of Antwerp, Belgium <span class="svc-sub">Project: C Code Conversion to One Counter Automata for Reachability Analysis</span>
+* Igor Schittekat, University of Antwerp, Belgium <span class="svc-sub">Project: Polyregular relations</span>
+* Pieter Hendriks, University of Antwerp, Belgium <span class="svc-sub">Project: Learning an Efficient Online STL Robustness Monitor</span>
 </div>
 
 <div class="jumbotron">
