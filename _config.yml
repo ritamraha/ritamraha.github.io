@@ -78,8 +78,10 @@ scholar:
   source: /bibs/
   bibliography: ref.bib
   bibliography_template: bibtemplate
-  sort_by: year, month
-  order: descending
+  # title is a tie-breaker so papers from the same year/month always
+  # appear in the same order (Ruby's sort is not stable)
+  sort_by: year, month, title
+  order: descending, descending, ascending
 
   replace_strings: true
   join_strings: true
