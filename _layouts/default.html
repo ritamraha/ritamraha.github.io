@@ -131,7 +131,9 @@
     const scrollTop = scrollEl.scrollTop || document.documentElement.scrollTop || document.body.scrollTop;
     const isAtTop = scrollTop < 50;
 
-    const shouldShow = isScrollable && isAtTop;
+    // hide once the footer is on screen, so the hint never covers it
+    const footerVisible = footer.getBoundingClientRect().top < window.innerHeight;
+    const shouldShow = isScrollable && isAtTop && !footerVisible;
     hint.style.opacity = shouldShow ? '0.85' : '0';
   }
 
@@ -177,6 +179,27 @@
     if (footerEl) observer.observe(footerEl, { childList: true, subtree: true });
   });
 </script>
+
+  <script>
+    // Slim contact bar: hide it while the full footer is visible
+    (function () {
+      var bar = document.getElementById('footer-bar');
+      var footer = document.getElementById('footer');
+      if (!bar || !footer) return;
+      function update() {
+        var visible = footer.getBoundingClientRect().top < window.innerHeight;
+        bar.classList.toggle('is-hidden', visible);
+      }
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(update).observe(footer);
+      }
+      window.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+      // enable the slide animation only after the first check (no flash on load)
+      requestAnimationFrame(function () { bar.classList.remove('no-anim'); });
+    })();
+  </script>
 
   <script>
     function syncFooterBehavior() {

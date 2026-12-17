@@ -1,3 +1,13 @@
+<!-- Slim bar: pinned to the bottom of the screen until the full footer scrolls into view.
+     Shows only what is not already on screen (name, role and email are in the header and profile card). -->
+<div id="footer-bar" class="footer-bar is-hidden no-anim">
+  {% assign office = site.data.footer.physical.lines %}
+  <span class="fb-office"><i class="fa fa-map-marker" aria-hidden="true"></i> {{ office | first }}{% if office.size > 1 %}<span class="fb-office-rest">, {{ office | shift | join: ", " }}</span>{% endif %}</span>
+  <span class="fb-sep" aria-hidden="true">·</span>
+  <a href="https://www.google.com/maps/search/?api=1&query={{ site.data.footer.maps_query | url_encode }}" target="_blank" rel="noopener noreferrer">View on map</a>
+  <span class="fb-sep fb-addr-part" aria-hidden="true">·</span>
+  <a class="fb-addr-part" href="#footer">Mailing address <i class="fa fa-angle-down" aria-hidden="true"></i></a>
+</div>
 <section id="footer">
 <div class="container-fluid">
   <div class="container-footer">

@@ -64,12 +64,12 @@ body {
   box-shadow: 0 2px 10px rgba(52, 152, 219, 0.15);
   backdrop-filter: blur(6px);
   transition: opacity 0.3s ease;
-  bottom: calc(var(--footer-height, 56px) + 2px);
+  bottom: calc(var(--footer-bar-height) + 12px);
 }
 
 @media (max-width: 768px) {
   .scroll-hint {
-    bottom: 15px !important;
+    bottom: calc(var(--footer-bar-height) + 10px) !important;
     z-index: 2000 !important;
   }
 }
@@ -127,10 +127,8 @@ body {
 section#footer {
   margin-top: 10px;
   background-color: rgba(36, 52, 67, 0.98) !important;
-  position: fixed;
-  right: 0;
-  left: 0;
-  bottom: 0;
+  /* sits at the end of the page instead of staying pinned over the content */
+  position: relative;
   --footer-gap: clamp(20px, 3.5vw, 72px);
   padding: 0 0 !important; 
   color: #eef2f5 !important;
@@ -409,17 +407,59 @@ section#footer.page-short {
   z-index: auto !important;
 }
 
-body.page-short header {
-  position: static !important;
-}
 
 main {
   flex: 1 1 auto; 
   min-height: 0;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
-  padding-bottom: calc(var(--footer-height, 56px) + 12px);
+  padding-bottom: 24px;
 }
+
+/* ---- Slim contact bar (pinned) ---- */
+:root { --footer-bar-height: 34px; }
+.footer-bar {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 950;
+  height: var(--footer-bar-height);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 12px;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  background: rgba(36, 52, 67, 0.97);
+  color: #eef2f5;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.10);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+.footer-bar a { color: #dbeafe; text-decoration: none; }
+.footer-bar a:hover { text-decoration: underline; }
+.footer-bar .fb-sep { opacity: 0.45; }
+/* hidden while the full footer is on screen */
+.footer-bar.is-hidden { transform: translateY(100%); opacity: 0; pointer-events: none; }
+.footer-bar.no-anim { transition: none; }
+body:not([data-theme="dark"]) .footer-bar {
+  background: var(--footer-bg-solid, #E6DFF0);
+  color: var(--footer-text, #111827);
+  border-top-color: var(--footer-border, #D6CCE6);
+}
+body:not([data-theme="dark"]) .footer-bar a { color: var(--footer-link, #7B2D8E); }
+.footer-bar .fb-office { overflow: hidden; text-overflow: ellipsis; }
+/* phones: office address and map link only, slightly smaller */
+@media (max-width: 575px) {
+  :root { --footer-bar-height: 32px; }
+  .footer-bar { font-size: 12px; gap: 8px; }
+  .footer-bar .fb-addr-part,
+  .footer-bar .fb-office-rest { display: none; }
+}
+/* very short screens (phones held sideways): no pinned bar */
+@media (max-height: 480px) { .footer-bar { display: none; } }
+@media print { .footer-bar { display: none; } }
 
 /* Mobile: remove footer padding from main since footer is not fixed */
 @media (max-width: 768px) {
@@ -2149,7 +2189,7 @@ main {
   .scroll-hint {
       font-size: 9px;
       padding: 4px 8px;
-      bottom: 10px !important;
+      bottom: calc(var(--footer-bar-height) + 8px) !important;
       position: fixed !important;
       z-index: 2000 !important;
       left: 50% !important;
