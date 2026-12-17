@@ -19,13 +19,14 @@
   border: 1px solid #3B82F6 !important; /* Tailwind blue-500 */
   color: #3B82F6 !important; /* Tailwind blue-500 */
   
-  /* Size & Shape - compact 8px height for minimal vertical space */
-  height: 8px !important;
-  min-width: 60px !important;
+  /* Size & Shape - compact tag-style buttons */
+  height: auto !important;
+  min-height: 26px !important;
+  min-width: 52px !important;
   width: auto !important;
-  padding: 1px 10px !important;
-  border-radius: 4px !important;
-  font-size: 11px !important;
+  padding: 4px 12px !important;
+  border-radius: 6px !important;
+  font-size: 12.5px !important;
   font-weight: 500 !important;
   text-transform: capitalize !important;
   line-height: 1 !important;
@@ -36,8 +37,8 @@
   align-items: center !important;
   justify-content: center !important;
   margin-right: 6px !important;
-  margin-bottom: 15px !important;
-  margin-top: 15px !important;
+  margin-bottom: 4px !important;
+  margin-top: 10px !important;
   margin-left: 0 !important;
   vertical-align: top !important;
   
