@@ -1,37 +1,14 @@
-# From: https://github.com/ainc/awesomeinc2013/blob/master/Rakefile 
-
 require "rubygems"
-require "tmpdir"
-
 require "bundler/setup"
 require "jekyll"
 
-ENV["JEKYLL_ENV"] = "production"
-
-desc "Generate blog files"
+desc "Build the site into _site (production settings)"
 task :generate do
+  ENV["JEKYLL_ENV"] = "production"
   Jekyll::Site.new(Jekyll.configuration({
     "source"      => ".",
     "destination" => "_site"
   })).process
 end
 
-
-desc "Generate and publish blog to gh-pages"
-task :publish => [:generate] do
-  Dir.mktmpdir do |tmp|
-    cp_r "_site/.", tmp
-
-    pwd = Dir.pwd
-    Dir.chdir tmp
-
-    system "git init"
-    system "git add ."
-    message = "Site updated at #{Time.now.utc}"
-    system "git commit -m #{message.inspect}"
-    system "git remote add origin git@github.com:ritamraha/rr_new_homepage.git"
-    system "git push origin master --force"
-
-    Dir.chdir pwd
-  end
-end
+# Publishing is done by .github/workflows/deploy.yml on every push to `source`.

@@ -1,6 +1,5 @@
 # Site settings
 title: Ritam Raha
-email: ritam.raha18@gmail.com
 description: >-
   Ritam Raha, postdoctoral researcher at the Max Planck Institute for
   Software Systems, working on formal methods, verification and learning
@@ -32,22 +31,6 @@ social:
 # google_analytics: UA-167467135-1
 # google_analytics_4: G-02KDGRRB2T
 # google_tag_manager: GTM-TZ9Z7HZ
-
-# Footer info
-affiliation: >
-    Ritam Raha<br/>
-    Postdoctoral Researcher in Computer Science<br/>
-    <a href="https://www.mpi-sws.org/" target="_blank">Max Planck Institute for Software Systems</a><br/>
-   
-location: >
-  Max Planck Institute for Software Systems<br/>
-  Room 318<br/>
-  Paul-Ehrlich Strasse G 26<br/>
-  67663 Kaiserslautern, Germany
-
-contact: >
-    <a href="mailto:ritam.raha18@gmail.com" target="_blank"><i class="fa fa-envelope fa-1x"></i> Contact Ritam via email</a> <br/>
-    <a href="/aboutwebsite.html"><i class="fa fa-github fa-1x"></i> Use this site as a template!</a>
 
 # Pages shown in navbar
 nav_pages:
