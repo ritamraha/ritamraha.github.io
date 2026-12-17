@@ -91,6 +91,12 @@ scholar:
 sass:
   sass_dir: _sass
   style: compressed
+  load_paths:
+    - _sass
+    - bootstrap-4-jekyll
+  # Bootstrap 4's SCSS predates Dart Sass; hide its deprecation noise
+  quiet_deps: true
+  silence_deprecations: [import, global-builtin, color-functions, slash-div]
 
 exclude:
   - Gemfile
