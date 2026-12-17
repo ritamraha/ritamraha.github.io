@@ -148,3 +148,17 @@ body .jumbotron .btn {
   border: 1px solid #3B82F6 !important;
   color: #3B82F6 !important;
 }
+/* Light theme (Warm Paper): rust-tinted PDF/BIB/DOI buttons to match the palette */
+body:not([data-theme="dark"]) .jumbotron .bibliography .btn,
+body:not([data-theme="dark"]) .jumbotron .btn {
+  background-color: #F6E7DA !important;
+  border-color: #B5652F !important;
+  color: #8A3B12 !important;
+}
+body:not([data-theme="dark"]) .jumbotron .bibliography .btn:hover,
+body:not([data-theme="dark"]) .jumbotron .btn:hover {
+  background-color: #8A3B12 !important;
+  border-color: #8A3B12 !important;
+  color: #FFFDF8 !important;
+  filter: none !important;
+}

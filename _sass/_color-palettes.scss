@@ -1,42 +1,44 @@
 /* ===== COLOR PALETTES ===== */
 
-    /* ACTIVE PALETTE: Pastel Dream */
+    /* ACTIVE PALETTE: Warm Paper (cream page, ink-brown text, rust accent, muted blue links)
+       Previous palette "Pastel Dream": page #E6DFF0, cards #FAF9FB, nav #AECDF5 -> #8DBBEB,
+       footer #E6DFF0 -> #F6BFD2, accent #7b2d8e */
 
     body:not([data-theme="dark"]) {
     
     /* Page structure colors */
-    --page-bg: #E6DFF0;
-    --card-bg: #FAF9FB; 
-    --card-border: #9CA3AF;
-    --card-shadow: rgba(17,24,39,0.08);
+    --page-bg: #F6F1E7;
+    --card-bg: #FFFDF8; 
+    --card-border: #E4DACA;
+    --card-shadow: rgba(80,60,30,0.08);
     
     /* Navigation colors */
-    --nav-bg-start: #AECDF5;
-    --nav-bg-end: #8DBBEB;
-    --nav-text: #111827;
-    --nav-text-hover: #374151;
-    --nav-border:#D6CCE6;
+    --nav-bg-start: #FFFDF8;
+    --nav-bg-end: #F8F2E6;
+    --nav-text: #2B2118;
+    --nav-text-hover: #8A3B12;
+    --nav-border: #E4DACA;
     
     /* Footer colors */
-        --footer-bg: linear-gradient(180deg, #E6DFF0 0%, #F6BFD2 100%);
-        --footer-text: #111827;
-        --footer-border: #D6CCE6;
-        --footer-bg-solid: #E6DFF0;
-        --footer-link: #7B2D8E;
-        --footer-link-hover: #5A3A76;
-        --footer-link-visited: #9B59B6;
+        --footer-bg: #EFE7D8;
+        --footer-text: #2B2118;
+        --footer-border: #E0D4BF;
+        --footer-bg-solid: #EFE7D8;
+        --footer-link: #8A3B12;
+        --footer-link-hover: #6B2C0C;
+        --footer-link-visited: #8A3B12;
         
     /* Text and link colors */
-    --text-primary: #111827;
-    --text-secondary: #4a3757;
-    --link-color: #2563EB;
-    --link-hover: #1D4ED8;
-    --heading-h1h2: #2D1B45; 
-    --heading-h3: #374151;   
+    --text-primary: #2B2118;
+    --text-secondary: #5B4A3A;
+    --link-color: #1F5F8B;
+    --link-hover: #8A3B12;
+    --heading-h1h2: #2B2118; 
+    --heading-h3: #3D2E22;   
 
     /* Interactive element colors */
-    --accent-primary: #7b2d8e;
-    --accent-secondary: #9b59b6;
+    --accent-primary: #8A3B12;
+    --accent-secondary: #B5652F;
     }
 
 
