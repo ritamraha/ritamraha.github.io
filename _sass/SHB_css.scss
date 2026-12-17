@@ -2133,3 +2133,29 @@ html {
 
 /* Your own name in publication author lists */
 .paper-authors .me { font-weight: 700; color: var(--text-primary); }
+
+/* Phones: stack the homepage profile card (photo on top, centred text)
+   so the name and title don't get squeezed into a narrow column */
+@media (max-width: 480px) {
+  body.homelay #newsid .jumbotron > center {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 12px !important;
+  }
+  body.homelay #newsid .jumbotron img {
+    width: 132px !important;
+    height: 132px !important;
+  }
+  body.homelay #newsid .jumbotron .mobile-info-content {
+    align-items: center !important;
+    gap: 6px !important;
+  }
+  body.homelay #newsid .jumbotron .mobile-title-section { padding: 2px 0 6px !important; }
+  body.homelay #newsid .jumbotron > center > div {
+    justify-content: center !important;
+    flex-wrap: nowrap !important;
+    gap: 8px !important;
+  }
+  body.homelay #newsid .jumbotron > center > div a i { font-size: 2rem !important; }
+}
