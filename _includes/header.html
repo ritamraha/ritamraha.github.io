@@ -11,12 +11,13 @@
     <div class="collapse navbar-collapse" id="navbarColor02">
       <ul class="navbar-nav ml-auto">
         <li class="nav-item">
-          <a class="nav-link" href="{{ site.url }}{{ site.baseurl }}/" {% if page.url == "/" %}aria-current="page"{% endif %}>Home</a>
+          <a class="nav-link{% if page.url == "/" %} active{% endif %}" href="{{ site.url }}{{ site.baseurl }}/" {% if page.url == "/" %}aria-current="page"{% endif %}>Home</a>
         </li> 
-        {% for page in site.nav_pages %}
+        {% for nav in site.nav_pages %}
+          {% assign nav_url = "/" | append: nav.name | append: "/" %}
           <li class="nav-item">
-            <a class="nav-link" href="{{ site.url }}{{ site.baseurl }}/{{ page.name }}" {% if page.url == "/" | append: page.name | append: "/" or page.url == "/" | append: page.name %}aria-current="page"{% endif %}>
-              {{ page.name | capitalize }}
+            <a class="nav-link{% if page.url == nav_url %} active{% endif %}" href="{{ site.url }}{{ site.baseurl }}/{{ nav.name }}/" {% if page.url == nav_url %}aria-current="page"{% endif %}>
+              {{ nav.name | capitalize }}
             </a>
           </li>
         {% endfor %}

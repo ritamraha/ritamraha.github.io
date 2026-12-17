@@ -1285,6 +1285,12 @@ body:not([data-theme="dark"]) a:hover {
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
 }
 
+/* Highlight the page you are on */
+.navbar-nav .nav-link.active {
+  color: #f39c12 !important;
+  box-shadow: inset 0 -2px 0 currentColor;
+}
+
 .navbar-brand {
   color: #ecf0f1 !important;
   font-family: 'Helvetica Neue', 'Arial', sans-serif;
