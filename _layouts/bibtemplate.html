@@ -174,7 +174,7 @@
 
 
 {% if bibtest %}
-<a href="{{ site.url }}{{ site.baseurl }}/papers/{{ entry.file }}" target="_blank"><button class="btn btn-emerald btm-sm">PDF</button></a>
+<a href="{{ site.url }}{{ site.baseurl }}/papers/{{ entry.file }}" target="_blank" rel="noopener" class="btn btn-emerald btm-sm">PDF</a>
 {% endif %}
 
 {% assign bibvideo = false %}
@@ -189,7 +189,7 @@
 
 
 {% if bibvideo %}
-<a href="{{ site.url }}{{ site.baseurl }}/talks/{{ entry.video }}" target="_blank"><button class="btn btn-emerald btm-sm">Video</button></a>
+<a href="{{ site.url }}{{ site.baseurl }}/talks/{{ entry.video }}" target="_blank" rel="noopener" class="btn btn-emerald btm-sm">Video</a>
 {% endif %}
 
 {% assign bibslides = false %}
@@ -204,7 +204,7 @@
 
 
 {% if bibslides %}
-<a href="{{ site.url }}{{ site.baseurl }}/slides/{{ entry.slides }}" target="_blank"><button class="btn btn-amber btm-sm">Slides</button></a>
+<a href="{{ site.url }}{{ site.baseurl }}/slides/{{ entry.slides }}" target="_blank" rel="noopener" class="btn btn-amber btm-sm">Slides</a>
 {% endif %}
 
 
@@ -214,15 +214,15 @@
 {% endif %}
 
 {% if bibdefenceslides %}
-<a href="{{ entry.defenceslides }}" target="_blank"><button class="btn btn-amber btm-sm">Defence Slides</button></a>
+<a href="{{ entry.defenceslides }}" target="_blank" rel="noopener" class="btn btn-amber btm-sm">Defence Slides</a>
 {% endif %}
 
 
 {% if entry.doi %}
 {% if entry.type == 'unpublished' %}
-<a href="{{ entry.doi | prepend: 'https://arxiv.org/abs/' }}" target="_blank"><button class="btn btn-blue btm-sm">ARXIV</button></a>
+<a href="{{ entry.doi | prepend: 'https://arxiv.org/abs/' }}" target="_blank" rel="noopener" class="btn btn-blue btm-sm">ARXIV</a>
 {% else %}
-<a href="{{ entry.doi | prepend: 'http://doi.org/' }}" target="_blank"><button class="btn btn-blue btm-sm">DOI</button></a>
+<a href="{{ entry.doi | prepend: 'https://doi.org/' }}" target="_blank" rel="noopener" class="btn btn-blue btm-sm">DOI</a>
 {% endif %}
 {% endif %}
 
@@ -235,20 +235,20 @@
 {% endif %}
 
 {% if entry.website %}
-<a href="{{ entry.website}}" target="_blank"><button class="btn btn-cyan btm-sm">website</button></a>
+<a href="{{ entry.website}}" target="_blank" rel="noopener" class="btn btn-cyan btm-sm">website</a>
 {% endif %}
 
 {% if entry.package %}
-<a href="{{ entry.package}}" target="_blank"><button class="btn btn-rose btm-sm">package</button></a>
+<a href="{{ entry.package}}" target="_blank" rel="noopener" class="btn btn-rose btm-sm">package</a>
 {% endif %}
 
 {% if entry.github %}
-<a href="{{ entry.github}}" target="_blank"><button class="btn btn-rose btm-sm">github</button></a>
+<a href="{{ entry.github}}" target="_blank" rel="noopener" class="btn btn-rose btm-sm">github</a>
 {% endif %}
 
 {%- comment -%} For theses, add a 'link' button to the URL (PhD thesis) {%- endcomment -%}
 {%- if is_thesis and entry.url -%}
-  <a href="{{ entry.url }}" target="_blank"><button class="btn btn-blue btm-sm">link</button></a>
+  <a href="{{ entry.url }}" target="_blank" rel="noopener" class="btn btn-blue btm-sm">link</a>
 {%- endif -%}
 
 {% if entry.abstract %}

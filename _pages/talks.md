@@ -38,8 +38,8 @@ permalink: /talks/
             </div>
         </div>
 
-        {% if t.video %}<a href="/talks/{{ t.video }}" target="_blank"><button class="btn btn-emerald btm-sm">Video</button></a>{% endif %}
-        {% if t.slides %}<a href="/slides/{{ t.slides }}" target="_blank"><button class="btn btn-amber btm-sm">Slides</button></a>{% endif %}
+        {% if t.video %}<a href="/talks/{{ t.video }}" target="_blank" rel="noopener" class="btn btn-emerald btm-sm">Video</a>{% endif %}
+        {% if t.slides %}<a href="/slides/{{ t.slides }}" target="_blank" rel="noopener" class="btn btn-amber btm-sm">Slides</a>{% endif %}
     </li>
 {% endfor %}
 </ol>
