@@ -2,7 +2,7 @@
 {% for member in site.data.pi %}
 <div class="jumbotron">
    <center>
-  <a href="{{site.url}}{{site.baseurl}}/about"><img src="{{site.url}}{{site.baseurl}}/images/selfpic/{{ member.cropped_photo }}" width="65%" style="display:inline-block; margin-left:auto; border-radius:  50%; margin-right:auto; margin-bottom:5px;"/></a>
+  <a href="{{site.url}}{{site.baseurl}}/about"><img src="{{site.url}}{{site.baseurl}}/images/selfpic/{{ member.cropped_photo }}" alt="Photo of {{ member.name }}" width="65%" style="display:inline-block; margin-left:auto; border-radius:  50%; margin-right:auto; margin-bottom:5px;"/></a>
   
   <!-- Mobile-specific info content wrapper -->
   <div class="mobile-info-content">
@@ -16,12 +16,12 @@
     
     <!-- Social icons section -->
     <div style="margin-bottom:5px">
-     {% if member.email %}<a href="mailto:{{ member.email }}" target="_blank"><i class="fa fa-envelope-square fa-3x"></i></a> {% endif %}
-     {% if member.cv %} <a href="{{ site.url }}{{ site.baseurl }}/{{ member.cv }}" target="_blank"><i class="ai ai-cv-square ai-3x"></i></a> {% endif %}
-     {% if member.scholar %} <a href="{{ member.scholar }}" target="_blank"><i class="ai ai-google-scholar-square ai-3x"></i></a> {% endif %}
-     {% if member.dblp %} <a href="{{ member.dblp }}" target="_blank"><i class="ai ai-dblp-square ai-3x"></i></a> {% endif %}
-     {% if member.github %} <a href="{{ member.github }}" target="_blank"><i class="fa fa-github-square fa-3x"></i></a> {% endif %}
-     {% if member.linkedin %} <a href="{{ member.linkedin }}" target="_blank"><i class="fa fa-linkedin-square fa-3x"></i></a> {% endif %}
+     {% if member.email %}<a href="mailto:{{ member.email }}" aria-label="Email" target="_blank"><i class="fa fa-envelope-square fa-3x" aria-hidden="true"></i></a> {% endif %}
+     {% if member.cv %} <a href="{{ site.url }}{{ site.baseurl }}/{{ member.cv }}" aria-label="CV (PDF)" target="_blank"><i class="ai ai-cv-square ai-3x" aria-hidden="true"></i></a> {% endif %}
+     {% if member.scholar %} <a href="{{ member.scholar }}" aria-label="Google Scholar" target="_blank"><i class="ai ai-google-scholar-square ai-3x" aria-hidden="true"></i></a> {% endif %}
+     {% if member.dblp %} <a href="{{ member.dblp }}" aria-label="DBLP" target="_blank"><i class="ai ai-dblp-square ai-3x" aria-hidden="true"></i></a> {% endif %}
+     {% if member.github %} <a href="{{ member.github }}" aria-label="GitHub" target="_blank"><i class="fa fa-github-square fa-3x" aria-hidden="true"></i></a> {% endif %}
+     {% if member.linkedin %} <a href="{{ member.linkedin }}" aria-label="LinkedIn" target="_blank"><i class="fa fa-linkedin-square fa-3x" aria-hidden="true"></i></a> {% endif %}
     </div>
   </div>
   </center>
