@@ -17,8 +17,9 @@
 (function(){
   try {
   var saved = localStorage.getItem('theme'); // 'dark'|'light' or null
-  // Default to dark when there's no saved preference
-  var theme = saved || 'dark';
+  // No saved choice yet: follow the visitor's system setting (dark if unknown)
+  var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+  var theme = saved || (prefersLight ? 'light' : 'dark');
 
     // Apply theme
     if (theme === 'dark') document.body.setAttribute('data-theme', 'dark');
