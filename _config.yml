@@ -1,9 +1,31 @@
 # Site settings
 title: Ritam Raha
 email: ritam.raha18@gmail.com
-description: Ritam Raha's Homepage
+description: >-
+  Ritam Raha, postdoctoral researcher at the Max Planck Institute for
+  Software Systems, working on formal methods, verification and learning
+  for cyber-physical systems.
 baseurl: ""
-url: ""
+url: "https://ritamraha.github.io"
+author: Ritam Raha
+lang: en
+
+# Used by jekyll-seo-tag for link previews and search results
+logo: /images/selfpic/self_cropped.jpg
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/selfpic/self_cropped.jpg
+twitter:
+  card: summary
+social:
+  name: Ritam Raha
+  links:
+    - https://github.com/ritamraha
+    - https://scholar.google.com/citations?user=9zJyPuQAAAAJ
+    - https://dblp.org/pid/249/2185.html
+    - https://www.linkedin.com/in/ritam-raha-157491118/
 
 
 # Google analytics ID: Remove or use your own!

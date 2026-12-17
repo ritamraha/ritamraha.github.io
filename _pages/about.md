@@ -1,7 +1,7 @@
 ---
 title: "About"
 layout: gridlay
-sitemap: false
+description: "About Ritam Raha: education, positions and contact links."
 permalink: /about/
 no_sidebar: true
 ---

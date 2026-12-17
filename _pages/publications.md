@@ -1,7 +1,7 @@
 ---
 title: "Publications"
 layout: gridlay
-sitemap: false
+description: "Publications by Ritam Raha on temporal logic learning, verification, games and automata."
 permalink: /publications/
 ---
 
