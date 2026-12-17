@@ -4,11 +4,13 @@
   {% include head.html %}
 
   <body class="{% if page.layout == 'homelay' %}homelay{% else %}other-page{% endif %}">
+  {% if site.google_tag_manager and jekyll.environment == 'production' %}
   <!-- Google Tag Manager (noscript): moved here per Google’s guidance -->
   <noscript>
     <iframe src="https://www.googletagmanager.com/ns.html?id={{ site.google_tag_manager }}"
             height="0" width="0" style="display:none;visibility:hidden"></iframe>
   </noscript>
+  {% endif %}
 
 <script>
 // Theme initializer
@@ -208,7 +210,6 @@
       }
 
       document.documentElement.style.setProperty('--footer-height', footerH + 'px');
-      console.log('syncFooterBehavior', { viewport, headerH, footerH, mainContentH, totalHeight, mainIsScrollable, isShort });
     }
 
     function syncHeaderHeightVar() {
