@@ -9,14 +9,27 @@ permalink: /miscellaneous/
 /* misc page: single-list layout styled like the homepage */
 .misc-container{
     max-width: 920px;
-    margin: 6px auto 36px auto;
-    padding: 6px 12px;
+    margin: 0;
+    padding: 0;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 1.02rem;
     line-height: 1.55;
     color: #222;
 }
+/* same card size as the Talks and Service pages */
+.jumbotron{
+    padding:3%;
+    padding-bottom:10px;
+    padding-top:10px;
+    margin-top:10px;
+    margin-bottom:30px;
+    width: calc(100% + 60px);
+    margin-left: -30px;
+    margin-right: -30px;
+    max-width: none;
+}
 .misc-list { list-style: none; margin: 0; padding: 0; }
+.jumbotron .misc-list li { font-size: 1.02rem; line-height: 1.55; }
 /* Use CSS grid per row so marker never overlaps content and stays aligned across breakpoints */
 .misc-list li {
     display: grid;
@@ -92,6 +105,9 @@ body:not([data-theme="dark"]) .misc-list li::before {
 
 </style>
 
+<div class="jumbotron">
+### Miscellaneous
+
 <div class="misc-container" markdown="1">
 <ul class="misc-list">
     <li>
@@ -106,4 +122,5 @@ body:not([data-theme="dark"]) .misc-list li::before {
         </div>
     </li>
 </ul>
+</div>
 </div>
